@@ -1,8 +1,8 @@
 # The Homebrew cask for icecap. Scripts/release.sh writes build/icecap.rb from this file,
 # with the version and checksum filled in, for the tap at fluffyrabbot/homebrew-tap.
 cask "icecap" do
-  version "0.1.3"
-  sha256 "26cd8de1de698369e95ae58ef47fe7a2b889eb9bb92f07768efe13e52df15ed4"
+  version "0.1.4"
+  sha256 "b70eec4c47b36ec8429261250476c1f39c5ee0993eeb4f00a485a42ff3f102d2"
 
   url "https://github.com/fluffyrabbot/icecap/releases/download/v#{version}/icecap-#{version}.dmg"
   name "icecap"
